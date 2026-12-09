@@ -1,4 +1,4 @@
-"""Robustness metric (Member 2).
+"""Robustness metric (Bingkun Han).
 
 Idea: each 4x4 region is one block in a tower. We push one block at a time, a
 little harder each round, and watch whether the tower falls (the predicted digit
